@@ -6,7 +6,7 @@
  * 2. Replace "YOUR_WEB3FORMS_ACCESS_KEY" below with your real access key,
  *    OR set VITE_WEB3FORMS_ACCESS_KEY in a local `.env` file / hosting environment variables.
  */
-export const WEB3FORMS_ACCESS_KEY_PLACEHOLDER = 'YOUR_WEB3FORMS_ACCESS_KEY';
+export const WEB3FORMS_ACCESS_KEY_PLACEHOLDER = 'a540494c-4dad-4414-a70f-6193a8443be4';
 
 export const WEB3FORMS_ENDPOINT = 'https://api.web3forms.com/submit';
 
